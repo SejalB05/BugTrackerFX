@@ -1,0 +1,11 @@
+*.class
+out/
+.idea/
+.vscode/
+
+# JavaFX SDK downloads
+javafx-sdk*/
+openjfx*/
+
+# Logs
+*.log
